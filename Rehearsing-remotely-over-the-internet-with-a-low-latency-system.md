@@ -68,7 +68,7 @@ music configurations these distances, and thus the delays, might be
 slightly larger, maybe up to 12-15 ms (4-5 m of distance), depending on
 the type of the group. With larger ensembles, these delays naturally
 increase. Let us consider a symphony orchestra and a hypothetical duo of
-4^th^ French Horn playing together with a Tuba. These instruments in a
+4th French Horn playing together with a Tuba. These instruments in a
 typical arrangement would be positioned on the opposite side of the
 stage, at least 15 m apart, which results in 45 ms of a delay. Similar
 (or longer) delays occur between the first stand of string section and
@@ -104,9 +104,9 @@ below 3 ms).
 
 How does "X" ms of latency sound? To put these numbers in perspective,
 let us consider the musical tempo. With quarter note at 120 beats per
-minute (BPM), or 2 beast per second, a single 16^th^ note lasts 125 ms.
+minute (BPM), or 2 beast per second, a single 16th note lasts 125 ms.
 The larger delays mentioned before (e.g. between distanced members of
-the orchestra) are on the order of 1/3rd of the length of that 16^th^
+the orchestra) are on the order of 1/3rd of the length of that 16th
 note.
 
 It is worth noting, that musicians use a multitude of cues for
