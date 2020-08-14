@@ -15,7 +15,7 @@ documenting a recent remote rehearsal can be found [here](https://vimeo.com/4472
 This paper is meant to document the up-to-date experiments on rehearsing
 remotely, over the internet, with a medium-size instrumental ensemble.
 This scenario arose due to the limitations of person-to-person contact
-as a precaution against the spread of COVID-19 Coronavirus. Practical
+as a precaution against the spread of COVID-19. Practical
 approach is described with the current results and future goals.
 
 The desire to play together have been expressed in numerous situations
