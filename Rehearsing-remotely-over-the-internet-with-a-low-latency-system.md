@@ -1,6 +1,6 @@
 Marcin Pączkowski <marcinp@uw.edu>\
-Postdoctoral Scholar, University of Washington\
-Conductor, Evergreen Community Orchestra
+Postdoctoral Scholar, [Department of Digital Arts and Experimental Media](https://dxarts.washington.edu/), University of Washington\
+Conductor, [Evergreen Community Orchestra](http://evergreencommunityorchestra.org/)
 
 This is a draft of a paper. In the current form the references are
 incomplete, the data needs more research, and more proofreading is
@@ -233,7 +233,7 @@ still performs typical directing gestures, they can't be reliably used
 by musicians for synchronization ("I wave my hands because I like to").
 
 Some specifics for the Jamulus setup are discussed below, however
-Jamulus documentation provides a more complete source for information in
+[Jamulus documentation](https://github.com/corrados/jamulus/wiki) provides a more complete source for information in
 that regard.
 
 Conductor's setup
