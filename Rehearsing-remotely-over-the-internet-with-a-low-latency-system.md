@@ -1,4 +1,4 @@
-Marcin Pączkowski <marcinp@uw.edu>\
+Marcin Pączkowski, <marcinp@uw.edu> | <http://marcinpaczkowski.com>\
 Postdoctoral Scholar, [Department of Digital Arts and Experimental Media](https://dxarts.washington.edu/), University of Washington\
 Conductor, [Evergreen Community Orchestra](http://evergreencommunityorchestra.org/)
 
