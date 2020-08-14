@@ -355,6 +355,8 @@ traffic is present on that connection. For the client machines, they
 only need to have upload speed to accommodate a single 300 kbps stream,
 plus the bandwidth of video connection (typically 500-1500 kbps)
 
+By default, the server will accept up to 10 connections at a time. In order to increase this limit, the server needs to be started from the command line with the parameter `-u` or `--numchannels` specified at a higher number.
+
 Routing
 -------
 
