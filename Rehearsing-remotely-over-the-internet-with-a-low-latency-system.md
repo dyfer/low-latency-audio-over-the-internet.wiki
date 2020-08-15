@@ -104,7 +104,7 @@ below 3 ms).
 
 How does "X" ms of latency sound? To put these numbers in perspective,
 let us consider the musical tempo. With quarter note at 120 beats per
-minute (BPM), or 2 beast per second, a single 16th note lasts 125 ms.
+minute (BPM), or 2 beats per second, a single 16th note lasts 125 ms.
 The larger delays mentioned before (e.g. between distanced members of
 the orchestra) are on the order of 1/3rd of the length of that 16th
 note.
