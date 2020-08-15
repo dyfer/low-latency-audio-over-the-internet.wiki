@@ -212,7 +212,7 @@ respective network and system latency will vary, they should all be
 delayed approximately by a similar amount, in relation to the click
 track and the accompaniment. The musicians were asked to use the mixer
 in the Jamulus software to listen primarily, or exclusively, to the
-accompaniment and the click track.
+accompaniment and the click track, turning down all other instruments.
 
 The resulting sound coming from the musicians was indeed delayed in
 relation to the click track and the accompaniment. In order to
@@ -325,6 +325,8 @@ musician from participating. While connection speed can be easily tested
 using various online services, connection stability and latency tests
 are not common and these parameters at the same time become apparent
 once Jamulus (or another low-latency system) connection is established.
+
+The crucial part of musicians' setup is the ability to control individual mix of all the instruments. Musicians were encouraged to turn up the accompaniment/click track only, and turn down all other instruments.
 
 Server requirements and limitation on the number of participants
 ----------------------------------------------------------------
